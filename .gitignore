@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Vector database
+chroma_db/
+
+# Uploaded documents
+data/*
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
